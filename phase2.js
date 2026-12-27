@@ -87,4 +87,4 @@ const p2PriorRender=render;render=function(){p2PriorRender();if((account||demo)&
 nav.find(x=>x[0]==='applications')[2]='My tracker';nav.find(x=>x[0]==='external')[2]='Find real jobs';nav.find(x=>x[0]==='apply')[2]='Practice application';
 
 // Start authentication only after the Phase 2 state handlers are ready.
-initAuth();
+// Phase 3 starts authentication after the expanded Academy is registered.
