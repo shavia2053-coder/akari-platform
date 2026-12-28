@@ -38,4 +38,4 @@ function p3Worksheet(id){const g=p3Guide(id),l=AKARI_LESSONS[id];if(!g||!l)retur
 function p3Download(text,filename){const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'})),a=document.createElement('a');a.href=url;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 function p3DownloadWorksheet(id){const t=p3Worksheet(id);if(t)p3Download(t,'akari-'+id+'-worksheet.txt');}
 function p3DownloadRecord(){const done=p3Done();p3Download('AKARI CAREER ACADEMY — PERSONAL LEARNING RECORD\n'+new Date().toLocaleDateString()+'\n'+done.size+'/'+guides.length+' modules completed\n\n'+guides.filter(g=>done.has(g.id)).map(g=>'- '+g.title).join('\n')+'\n\nSelf-reported learning activity; not an accredited certificate or verified skill assessment.\n','akari-learning-record.txt');}
-initAuth();
+// Phase 4 initialises authentication after registering live opportunity handlers.
